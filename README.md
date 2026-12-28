@@ -6,15 +6,15 @@ I'm a B.Tech student at G.H. Raisoni College of Engineering, Nagpur (2023–2027
 - 🔬 IEEE ICDT 2025 published researcher; another paper under review
 - ☁️ Experience with cloud platforms, industrial automation and digital twins
 - 📍 Nagpur, Maharashtra, India
-🛠️ Technical Skills
-Area	Technologies
-Languages	Python, JavaScript, SQL, HTML5, CSS3
-Frontend	React.js, Responsive Web Design
-Backend	Node.js, Express.js, REST APIs, Web APIs
-Databases	MongoDB, MySQL, PostgreSQL
-AI/ML	PyTorch, Scikit-learn, OpenCV, YOLOv8, Pandas, NumPy
-Tools & Platforms	Git, GitHub, AWS, Google Cloud Platform, Linux, Arduino IDE, Siemens Cloud
-Core Subjects	DSA, OOP, DBMS, Operating Systems, Machine Learning, Deep Learning
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, JavaScript, SQL, HTML5, CSS3 |
+| Frontend | React.js, Responsive Web Design |
+| Backend | Node.js, Express.js, REST APIs, Web APIs |
+| Databases | MongoDB, MySQL, PostgreSQL |
+| AI/ML | PyTorch, Scikit-learn, OpenCV, YOLOv8, Pandas, NumPy |
+| Tools & Platforms | Git, GitHub, AWS, Google Cloud Platform, Linux, Arduino IDE, Siemens Cloud |
+| Core Subjects | DSA, OOP, DBMS, Operating Systems, Machine Learning, Deep Learning |
 🚀 Featured Projects
 AI-Based Fault Diagnosis in Solar Agricultural Pumps through Digital Twin
 July 2026 – November 2026
