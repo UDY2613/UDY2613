@@ -83,32 +83,7 @@ My work and interests span Artificial Intelligence, Machine Learning, IoT, Cloud
 
 ---
 
-## 🚀 Featured Projects
 
-### 1. AI-Based Fault Diagnosis in Solar Agricultural Pumps through Digital Twin
-*July 2026 – November 2026*
-
-- Built a Python-based digital twin pipeline simulating 1 Hz sensor data across five operating conditions and three weather profiles.
-- Developed a comparative ML dashboard evaluating Linear SVM, Random Forest and XGBoost.
-- Investigated raw-signal and physics-informed feature representations for fault diagnosis.
-- Improved Linear SVM macro-F1 from **0.825 to 0.882**.
-- Reduced rapid-cloud exact-event false-alarm rate from **52.4% to 5.4%**.
-- Research paper currently under review.
-
-### 2. Facial Recognition-Based Automated Access Control System
-*October 2024 – December 2024*
-
-- Developed an IoT-based facial recognition system using ESP32-CAM and OpenCV for real-time identity verification and automated access control.
-- Optimized image processing and feature extraction, reducing system response latency by approximately **10–12%**.
-- Evaluated system performance and deployment feasibility.
-- Research paper published at **IEEE ICDT 2025**.
-
-### 3. SIH Alumni Portal
-
-- Contributed to the development of an Alumni Portal as part of the Smart India Hackathon (SIH) project.
-- Explored full-stack web development and practical application development.
-
----
 
 ## 💼 Internship Experience
 
@@ -135,58 +110,6 @@ My work and interests span Artificial Intelligence, Machine Learning, IoT, Cloud
 - *AI-Based Fault Diagnosis in Solar Agricultural Pumps through Digital Twin* — Research paper under review.
 
 My research interests include computer vision, machine learning, intelligent fault diagnosis, digital twins and applied AI.
-
----
-
-## 🏆 Leadership & Achievements
-
-### IEEE Computational Intelligence Society (CIS)
-**Chairperson | October 2025 – July 2026**
-
-- Led a 25-member student chapter team at G.H. Raisoni College of Engineering.
-- Organized 5+ AI/ML-focused technical events with 100+ participants.
-- Worked across technical execution, research initiatives, event management and team coordination.
-- Promoted student engagement in Computational Intelligence and emerging technologies.
-
-### Toastmasters
-**Sergeant at Arms | Raisoni Institute's Brio Toastmasters Club**
-
-- Received the **Excellence in Logistics Award (2025)**.
-- Secured **2nd place in the Division-Level International Speech Contest**.
-- Developed public speaking, communication, leadership and event management skills.
-
-### Academic Achievement
-
-- Qualified **GATE 2026 – Computer Science**.
-- Consistently maintained a strong academic record.
-
----
-
-## 🎓 Education
-
-**Bachelor of Technology – Computer Science & Engineering (IoT)**
-
-G.H. Raisoni College of Engineering, Nagpur
-
-2023 – 2027 | **CGPA: 9.78/10**
-
-**Higher Secondary Certificate (HSC)**
-
-Tip Top Convent Secondary and Higher Secondary School | 2022 | 81.5%
-
-**Secondary School Certificate (SSC)**
-
-Tip Top Convent Secondary and Higher Secondary School | 2020 | 97.4%
-
----
-
-## 📜 Certifications
-
-- Python – IIT Bombay (Spoken Tutorial)
-- C and C++ – IIT Bombay (Spoken Tutorial)
-- RDBMS – IIT Bombay (Spoken Tutorial)
-- Cyber Security Essentials – Cisco
-- The Joy of Computing using Python – IIT Madras (NPTEL)
 
 ---
 
